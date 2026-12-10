@@ -1,0 +1,10 @@
+# photos and missions show real house locations: keep them out
+*.kmz
+*.kml
+*.wpml
+*.jpg
+*.JPG
+*.jpeg
+*.DNG
+*.tif
+__pycache__/
