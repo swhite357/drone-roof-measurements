@@ -1,12 +1,14 @@
 # Drone roof mapping mission
 
+> ## 📋 [Open the checklist (PDF)](Roof-Mapping-Mission-Checklist.pdf) · [Download the PDF](https://github.com/swhite357/drone-roof-mission/raw/main/Roof-Mapping-Mission-Checklist.pdf) · [Read it on GitHub](CHECKLIST.md)
+
 A checklist and two small scripts for flying a **DJI drone** over a house in an automatic cross-grid, then processing the photos in **WebODM** into a model you can measure the roof from.
 
 Tested with a DJI Mini 4 Pro and the DJI RC 2 controller. On the test house, eave lengths came out within 1–2% of a tape measure using the drone's GPS only.
 
 ## Start here
 
-- **[CHECKLIST.md](CHECKLIST.md)**: the full step-by-step checklist, also as a printable PDF: **[Roof Mapping Mission Checklist.pdf](Roof%20Mapping%20Mission%20Checklist.pdf)**
+- **[CHECKLIST.md](CHECKLIST.md)**: the full step-by-step checklist, to read on GitHub.
 - The setting people miss: **camera Aspect Ratio 4:3**, not 16:9.
 
 ## The workflow in one line each

@@ -12,7 +12,7 @@ import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "CHECKLIST.md")
-OUT = os.path.join(ROOT, "Roof Mapping Mission Checklist.pdf")
+OUT = os.path.join(ROOT, "Roof-Mapping-Mission-Checklist.pdf")
 
 
 def inline(t):
